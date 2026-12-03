@@ -25,17 +25,17 @@
         {
           "file": "sounds/default/start/play.wav",
           "label": "Pitch looks good, conditions are perfect. Let's play!",
-          "sha256": "de8297d1cafff1aca1b489b48d5cd4f162b00753369f092d802b642cf8fa08c2"
+          "sha256": "547d88d1af17614537b0146c19bcb4a2b6cb6a752cce36520ed44d296dbc685c"
         },
         {
           "file": "sounds/default/start/toss.wav",
           "label": "Claude has won the toss and elected to code first!",
-          "sha256": "76eef290fcd7098224a94632cb9dd5ba0f3e94e52491e9d3b7e0e1b51c5b386f"
+          "sha256": "53672cf3efb7d1eb636485b001c2fd9b0625ecde3673ad373b242946b6dd5dec"
         },
         {
           "file": "sounds/default/start/welcome.wav",
           "label": "Welcome to the stadium! Captain Claude walks out to bat.",
-          "sha256": "13ffea1ea82b4fdc48069cf07889233a5b960906b328b98b31f4ff8f76cc46cb"
+          "sha256": "46e54eb1fb9adc10a1b37fc234d1042f12b395fe4eb2bad74dd914eb5dd1f52c"
         }
       ]
     },
@@ -44,27 +44,27 @@
         {
           "file": "sounds/default/done/century.wav",
           "label": "That's a century! Raise the bat!",
-          "sha256": "411c853a34e9e1f437098c7f06067ea1e5a8cb7f1c7bd03ca26cd3e1e1b39156"
+          "sha256": "90a30495bd8be599cbd4b02ec62c28110f96efc2877a289991643d3a0235105b"
         },
         {
           "file": "sounds/default/done/four.wav",
           "label": "FOUR! Cracking shot through the covers!",
-          "sha256": "4b069700f8e4ad1ead55bbfa0662d8af095c71c452978469f5b7d7859d543ed6"
+          "sha256": "38cefcd6e6cdf9b829400e37bd099a59eec3e3f5faf9dc57d9ae10b3d0a1e6d1"
         },
         {
           "file": "sounds/default/done/match.wav",
           "label": "And that's the match! What a finish!",
-          "sha256": "05582c854a80988162944e6a57af2999e2f36337d70c9a5c295d51c5e8d807fb"
+          "sha256": "355d8f70feec32b0ea1bc45ea79c9a6cde0a42d49b60a0cd7d793d9e5bbac3a3"
         },
         {
           "file": "sounds/default/done/out-of-ground.wav",
           "label": "Up, up, and out of the ground!",
-          "sha256": "5727bc9f977bbe319584045292c5ade1972debd05e5e3486b358fedde1d77dee"
+          "sha256": "d7bc812044284efc2e5e812cf2e5f720135457f5d08cd265a7696c879164c1cf"
         },
         {
           "file": "sounds/default/done/six.wav",
           "label": "That's a SIX! Into the stands!",
-          "sha256": "757abf1a07045667b7904a168745b44b2dfd0110b1d329a7f21a189322aa666c"
+          "sha256": "c0c48beed3792fb2b5b7b86daad8b6559eacc3cdbb0d61720d19ae64226409e6"
         }
       ]
     },
@@ -73,22 +73,22 @@
         {
           "file": "sounds/default/error/bowled.wav",
           "label": "OUT! Clean bowled!",
-          "sha256": "7c025dab52badb8afdd616eeb5e28ba758af7da6a3be30871c5387de1dccd523"
+          "sha256": "6e446a887d702caa9acfdb8a86665bd94c7ec5f5a803421ca92a6297b675064d"
         },
         {
           "file": "sounds/default/error/caught.wav",
           "label": "Caught behind! Big wicket!",
-          "sha256": "6b3e0e9121d29f4cee13edb6a2644b5720c9755c87cbc63fc7750035bd06695b"
+          "sha256": "c3235d68f495a054bd69a544940490da62edca83227bf727ab74bae7b11a0e58"
         },
         {
           "file": "sounds/default/error/runout.wav",
           "label": "Oh, that's a run out! Terrible mix-up in the middle!",
-          "sha256": "63c1b78e7a2be2ba6045f27d13e938d2a240d9fda74f40149cecb635ed62732f"
+          "sha256": "2d834fc70700c906aaef0972a529c8f1d95657139c9596a1c0ebdda7485be5c0"
         },
         {
           "file": "sounds/default/error/slip.wav",
           "label": "Edged, and taken at slip!",
-          "sha256": "8a9464d0fa9af41923939dc986113f9683d5bedfb52b55e0f5c1910d7d326c88"
+          "sha256": "c975ed6d60bd605a9f2a16042927e5a122f6d5cc2b1fa6edc6dc7bd823d1e53a"
         }
       ]
     },
@@ -97,17 +97,17 @@
         {
           "file": "sounds/default/waiting/big-appeal.wav",
           "label": "Big appeal! Your decision, umpire!",
-          "sha256": "28d6dcf62f902118b653c6b7626bc9d3890f914840d865d2df8ed76a18e0873c"
+          "sha256": "fed27b7911c6019747cc2eace5fe2f9d6b8e82a0896b4693c9b0a730d48cc563"
         },
         {
           "file": "sounds/default/waiting/drinks.wav",
           "label": "Drinks break. The captain is waiting for you.",
-          "sha256": "4c36777826897ce68791d429770162451a94dc83a8af6b520c817141467eb1d8"
+          "sha256": "1c3abb39404227fd975727f25326c1e56788138e3810d9a2be02c07b936fd82a"
         },
         {
           "file": "sounds/default/waiting/third-umpire.wav",
           "label": "Appeal! Over to the third umpire.",
-          "sha256": "d6b0e932cbd831880437029d14085ec60ab7da5e777701a02642a98b82a18ba1"
+          "sha256": "78256a99459cc722238dd33539ba514db8b7272b0e2701637ac555fd63be8a56"
         }
       ]
     },
@@ -116,12 +116,12 @@
         {
           "file": "sounds/default/rain/bad-light.wav",
           "label": "Bad light. The umpires are taking them off.",
-          "sha256": "36446086fa963e3ec17d628c9e9b71c2d40b864b75550e4e69fd761fc303768b"
+          "sha256": "adf308cc19b747b29a1d40e04e2d8a8da1a88ad5d6676e5de11c2b84560e4468"
         },
         {
           "file": "sounds/default/rain/rain.wav",
           "label": "Rain stops play! The covers are coming on.",
-          "sha256": "137a75591b95c8fdf1315054657219b68f6f8318249d139ea7b8a90fce5e685f"
+          "sha256": "aa2d750fbf7d4f4e794bd0abfd834bb933693bf6a7130d71fa880518f32c57d9"
         }
       ]
     }

@@ -1,0 +1,14 @@
+# event|file name|line|crowd   — Hindi pack (voice: hm_psi, --speed-scale 0.85)
+start|swagat|स्टेडियम में आपका स्वागत है! कप्तान क्लॉड बल्लेबाज़ी के लिए उतर रहे हैं!
+start|toss|टॉस जीतकर क्लॉड ने पहले कोडिंग करने का फ़ैसला किया है!
+done|chhakka|छक्का! गेंद सीधे स्टैंड्स में!|crowd
+done|chauka|चौका! क्या शानदार शॉट है!|crowd
+done|shatak|शतक! बल्ला उठाइए, दर्शक खड़े हो गए हैं!|crowd
+done|match|और मैच ख़त्म! क्या ज़बरदस्त फ़िनिश है!|crowd
+error|bowled|आउट! एकदम क्लीन बोल्ड!|crowd
+error|catch|कैच आउट! बहुत बड़ा विकेट!|crowd
+error|runout|रन आउट! बीच पिच पर बड़ी गड़बड़!
+waiting|appeal|अपील! फ़ैसला अब थर्ड अंपायर के हाथ में!
+waiting|drinks|ड्रिंक्स ब्रेक! कप्तान आपका इंतज़ार कर रहे हैं।
+rain|baarish|बारिश ने खेल रोक दिया! कवर्स लाए जा रहे हैं।
+rain|roshni|ख़राब रोशनी! अंपायर खिलाड़ियों को बाहर ले जा रहे हैं।

@@ -57,6 +57,15 @@ All optional — set them in your shell profile.
 
 **Mute:** `mkdir -p ~/.howzat && touch ~/.howzat/muted` · **Unmute:** `rm ~/.howzat/muted`
 
+## Packs included
+
+| Pack | Voice | Use it |
+|---|---|---|
+| `default` | English, British broadcast style | on by default |
+| `hindi` *(beta)* | हिंदी कमेंट्री — "छक्का! गेंद सीधे स्टैंड्स में!" | `export HOWZAT_PACK=hindi` |
+
+Both are generated with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), an open-source (Apache 2.0) text-to-speech model, with a stadium crowd mixed in. Regenerate or add languages with `tools/make-voice-pack.py`.
+
 ## Make your own pack 🎙️
 
 A pack is just folders of `.wav` files:
@@ -87,6 +96,8 @@ No network, no telemetry, nothing but a ~90-line bash script and some wav files.
 ## Credits
 
 Inspired by [PeonPing](https://github.com/PeonPing/peon-ping)'s Warcraft peons. Built with Claude Code, obviously.
+
+Voices: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache 2.0).
 
 Not affiliated with Anthropic, the ICC, or any broadcaster. All commentary lines are original.
 

@@ -1,6 +1,8 @@
 # Recording your own commentary
 
-The default pack is a robot voice so the plugin works out of the box. A real human voice — yours, your friends', your dad doing his best impression — is what makes people share it.
+The built-in packs use an AI voice (Kokoro). A real human voice — yours, your friends', your dad doing his best impression — adds personality, and a native speaker will always beat the AI for Hindi or any regional pack.
+
+To generate a pack with AI instead: edit `tools/lines.txt` (or write a new lines file) and run `tools/make-voice-pack.py` — setup steps are at the top of that script.
 
 ## The lines
 
