@@ -14,14 +14,14 @@ It needs your approval → *"Appeal! Over to the third umpire."*
 Inside Claude Code:
 
 ```
-/plugin marketplace add YOUR_GITHUB/howzat
+/plugin marketplace add DharmikJagodana/howzat
 /plugin install howzat@howzat
 ```
 
 Or from your terminal:
 
 ```bash
-claude plugin marketplace add YOUR_GITHUB/howzat && claude plugin install howzat@howzat
+claude plugin marketplace add DharmikJagodana/howzat && claude plugin install howzat@howzat
 ```
 
 Restart Claude Code. Play!
@@ -29,7 +29,7 @@ Restart Claude Code. Play!
 **Already use [PeonPing](https://github.com/PeonPing/peon-ping)?** Howzat is also a CESP sound pack:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB/howzat && peon packs install-local ./howzat
+git clone https://github.com/DharmikJagodana/howzat && peon packs install-local ./howzat
 ```
 
 ## When it plays

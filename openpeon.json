@@ -5,12 +5,12 @@
   "version": "1.0.0",
   "description": "SIX when the task is done, OUT when it breaks, APPEAL when it needs you.",
   "author": {
-    "name": "YOUR_NAME",
-    "github": "YOUR_GITHUB"
+    "name": "Dharmik Jagodana",
+    "github": "DharmikJagodana"
   },
   "license": "MIT",
   "language": "en",
-  "homepage": "https://github.com/YOUR_GITHUB/howzat",
+  "homepage": "https://github.com/DharmikJagodana/howzat",
   "tags": [
     "cricket",
     "sports",
