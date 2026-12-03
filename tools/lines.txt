@@ -1,0 +1,18 @@
+# event|file name|line   (crowd = add stadium roar under it)
+start|welcome|Welcome to the stadium! Captain Claude walks out to bat.
+start|toss|Claude has won the toss and elected to code first!
+start|play|Pitch looks good, conditions are perfect. Let's play!
+done|six|That's a SIX! Into the stands!|crowd
+done|four|FOUR! Cracking shot through the covers!|crowd
+done|out-of-ground|Up, up, and out of the ground!|crowd
+done|century|That's a century! Raise the bat!|crowd
+done|match|And that's the match! What a finish!|crowd
+error|bowled|OUT! Clean bowled!|crowd
+error|caught|Caught behind! Big wicket!|crowd
+error|runout|Oh, that's a run out! Terrible mix-up in the middle!
+error|slip|Edged, and taken at slip!|crowd
+waiting|third-umpire|Appeal! Over to the third umpire.
+waiting|big-appeal|Big appeal! Your decision, umpire!
+waiting|drinks|Drinks break. The captain is waiting for you.
+rain|rain|Rain stops play! The covers are coming on.
+rain|bad-light|Bad light. The umpires are taking them off.

@@ -1,0 +1,17 @@
+{
+  "name": "howzat",
+  "owner": {
+    "name": "YOUR_NAME",
+    "url": "https://github.com/YOUR_GITHUB"
+  },
+  "metadata": {
+    "description": "Howzat: cricket commentary sound packs for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "howzat",
+      "source": "./",
+      "description": "Cricket commentary for your coding agent. SIX when the task is done, OUT when something breaks, APPEAL when it needs you."
+    }
+  ]
+}

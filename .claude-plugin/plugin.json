@@ -1,0 +1,13 @@
+{
+  "name": "howzat",
+  "version": "1.0.0",
+  "description": "Cricket commentary for your coding agent. SIX when the task is done, OUT when something breaks, APPEAL when it needs you.",
+  "author": {
+    "name": "YOUR_NAME",
+    "url": "https://github.com/YOUR_GITHUB"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB/howzat",
+  "repository": "https://github.com/YOUR_GITHUB/howzat",
+  "license": "MIT",
+  "keywords": ["sounds", "notifications", "cricket", "fun", "hooks"]
+}
